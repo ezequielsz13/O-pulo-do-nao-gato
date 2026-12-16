@@ -6,6 +6,13 @@ Controles:
 
 Com o projeto exportado como executável, basta abrir o arquivo Portfolio-UniFECAF.exe para executar o jogo.
 
+Referências dos assets utilizados:
+- Musicas por JDSherbert – https://jdsherbert.itch.io
+- Efeitos sonoros por Chequered Ink - https://ci.itch.io
+- Sprites do jogador por RGS_Dev - https://rgsdev.itch.io
+- Sprites do fundo por styloo - https://styloo.itch.io
+- Diversos sprites por Kenney.nl - https://kenney.nl
+
 Print fase 1
 <img width="1366" height="768" alt="Fase_1" src="https://github.com/user-attachments/assets/7268a4eb-4aff-4374-8360-84af149eb22c" />
 
